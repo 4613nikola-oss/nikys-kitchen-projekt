@@ -1,7 +1,7 @@
 # Niky's Kitchen – kniha projektu
 
 Sem se zapisuje jen to, na čem jsme se v chatu **shodly**. Nápady, o kterých ještě nevíme, patří do části 💡 Nápady.
-Poslední aktualizace: 2026-11-24
+Poslední aktualizace: 2026-12-02
 
 ---
 
@@ -266,4 +266,5 @@ Seřazené podle doporučeného pořadí.
 * Shopify ukázkový obchod: https://admin.shopify.com/store/nikys-krabicky
 * E-commerce akademie (modul 16 Shopify): https://claude.ai/artifact/LMsffmgAa9jSQo5jL4Ugpm
 * Zápisek „Databáze pro Niky's Kitchen“ v Notionu: https://app.notion.com/p/4118e89419e08160afb9e772c22b1c57
+* Kurz „Jak vznikly účty, Hrnec, CRM a nový vzhled“ v Notionu (postup krok za krokem, úkol se Supabase, slovníček): https://app.notion.com/p/42a8e89419e0817390b6daacd228cb85
 * Docker obraz: https://hub.docker.com/r/nikolapaluskova/jidlo-od-a-z
