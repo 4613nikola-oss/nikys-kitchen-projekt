@@ -72,6 +72,9 @@ flowchart LR
 7. **Obchod, newsletter, právo** – produkty a ceny podle průzkumu trhu, „Mám zájem“ místo předčasného „Koupit“, ochrana soukromí, přístupnost, SEO.
 8. **Nový vzhled (fáze B)** – Tečka v tenké lince jako logo, vlastní ikonky, bylinkové pozadí, karta jako polaroid, mikroanimace.
 9. **Shopify** – ukázkový obchod se třemi druhy zboží, kolekcemi, skladem, slevou a testovací objednávkou.
+10. **Novinový a komiksový vzhled (fáze C)** – web jako „Zpravodaj zdravé kuchyně“, komiksové okénka s Tečkou, víc receptů (29) a delší články s tipy, recepty a fakty.
+11. **Účty a hra v appce** – nepovinné přihlášení kódem z e-mailu (Supabase, EU), synchronizace mezi zařízeními, Hrnec se surovinami místo razítek.
+12. **CRM pro účty** – přehled uživatelů, statistiky a segmenty jen pro majitelku, souhlas s e-maily zvlášť, evidence GDPR a zpětná vazba v appce.
 
 Rozhodnutí a jejich důvody jsou zapsané v [PROJEKT.md](PROJEKT.md).
 
@@ -79,27 +82,37 @@ Rozhodnutí a jejich důvody jsou zapsané v [PROJEKT.md](PROJEKT.md).
 
 ![Přehled receptů s hledáním, filtry a kartami s fotkou](docs/case-study/web-recepty.webp)
 
-- **17 receptů** (slané, sladké, nápoje), každý s fotkou, časem, kcal a alergeny.
+- **29 receptů** (slané, sladké, nápoje), každý s fotkou, časem, kcal, bílkovinami a alergeny.
 - **Hledání, které zvládne překlepy** („omleta“ najde omeletu) a nabídne podobné recepty.
 - **Filtry** podle kategorie, jídla (#snídaně, #do15minut, #vegetariánské) a „bez alergenu“.
 - **Recept na 1 porci** s přepočtem surovin i kcal, **odškrtávání surovin** při vaření, **tisk do PDF**.
+- **Postup s fotkami a ikonkami kroků** – čas a teplota jsou zvýrazněné, náročnost ukazuje obličej s tečkami („na víkend“).
+- **Z receptu rovnou do appky** – tlačítko pošle suroviny do nákupního seznamu v appce, pod receptem jsou podobné recepty a články k tématu.
 - **Jeden základ, tři varianty** – varianty po dnech, aby se vařilo jednou na víc dní.
-- **6 článků** – nejdřív „v kostce“, víc po rozkliknutí, se zdroji.
+- **6 delších článků** – rámečky „Víš, že…?“, tipy a recepty přímo v textu, filtr podle cíle (Fit / Normal / Svaly) a hashtagů, se zdroji.
 
 ![Recept na počítači, tabletu a mobilu](docs/case-study/web-recept-zarizeni.webp)
+
+| Postup receptu | Články |
+|---|---|
+| ![Postup s fotkami kroků, zvýrazněnou teplotou a ikonkou trouby](docs/case-study/web-recept-postup.webp) | ![Články: komiksové okénko, filtr podle cíle a hashtagy](docs/case-study/web-clanky.webp) |
 
 ## 6. Appka Jídlo od A–Z
 
 ![Recept na webu a appka v mobilu: Můj den a Lednička](docs/case-study/appka-a-web.webp)
 
-| Profil s avatarem | Můj den |
-|---|---|
-| ![Profil: výběr avatara a výpočet příjmu](docs/case-study/appka-profil.webp) | ![Můj den: příjem rozdělený do jídel a návrh receptů](docs/case-study/appka-den.webp) |
+| Můj profil | Můj den | Hrnec |
+|---|---|---|
+| ![Můj profil: avatar, cíl a tři kroužky – kcal, bílkoviny a voda v procentech](docs/case-study/appka-profil.webp) | ![Můj den: příjem rozdělený do jídel a návrh receptů](docs/case-study/appka-den.webp) | ![Moje kuchařka: hrnec, do kterého se za každé uvařené jídlo přidá surovina](docs/case-study/appka-hrnec.webp) |
 
-- **Profil** – výpočet příjmu podle Mifflin-St Jeor, jen pro dospělé, nikdy pod bazální metabolismus. Výběr avatara (Tečka, salát, avokádo…).
-- **Můj den** – příjem rozdělený do snídaně, oběda, svačiny a večeře, recepty a porce na míru.
-- **Lednička** – recepty z toho, co je doma. **Nákup** – seznam z receptů nebo celého dne.
-- Údaje zůstávají jen v prohlížeči (localStorage). Appka jde přidat na plochu mobilu (PWA).
+- **Profil** – výpočet příjmu podle Mifflin-St Jeor, jen pro dospělé, nikdy pod bazální metabolismus. Avatar, cíl a **kroužky „Dnes zatím“** (kcal, bílkoviny, voda), které se barví podle toho, kolik už máš. Sekce jdou sbalit.
+- **Můj den** – příjem rozdělený do snídaně, oběda, svačiny a večeře, recepty a porce na míru, „Mám uvařeno“, sklenice vody na kliknutí, pohled na týden a měsíc.
+- **Lednička** – recepty z toho, co je doma, a co chybí. **Nákup** – seznam podle skupin v obchodě, odhad ceny, tisk, stažení a odkazy do e-shopů.
+- **Hrnec** – za každé uvařené jídlo jedna surovina, plný hrnec (5) odemkne nový recept do sbírky.
+- **Účet je nepovinný** – přihlášení 6místným kódem z e-mailu, data se synchronizují mezi mobilem a počítačem. Bez účtu zůstává všechno jen v prohlížeči. Stažení dat i smazání účtu jedním klikem.
+- **Zpětná vazba** – hvězdičky a krátký vzkaz přímo v appce. Appka jde přidat na plochu mobilu (PWA).
+
+**CRM (jen pro majitelku, v Supabase):** přehled uživatelů, statistiky bez jmen, nejoblíbenější a nejvařenější recepty, segmenty (cíl, jídelníček, noví, „nevaří 14+ dní“). E-maily se ukážou jen u lidí, kteří dali souhlas. Každá registrace, změna souhlasu, stažení dat a smazání účtu se zapíše do evidence GDPR. Přehledy jsou zamčené pravidly v databázi, přes web ani appku se k nim nikdo nedostane.
 
 ## 7. Obchod na webu a Shopify
 
@@ -155,6 +168,7 @@ flowchart LR
 | Vývoj | Docker Compose (web, databáze, Adminer) | nic se neinstaluje do počítače |
 | Nasazení | GitHub Actions s dočasnou databází → GitHub Pages | po nahrání na `main` se web sám sestaví |
 | Appka | čisté HTML/CSS/JS, PWA | jednoduché, funguje všude, i offline se zálohou |
+| Účty a CRM | Supabase (EU): přihlášení kódem z e-mailu, Row Level Security, pohledy pro CRM; e-maily přes Brevo | nepovinné, každý vidí jen svá data |
 
 ![Tabulky databáze v Admineru](docs/case-study/databaze-tabulky.webp)
 
@@ -168,7 +182,9 @@ flowchart LR
 | Terakota | `#a24e33` | hlavní výzva, slané |
 | Bylinkové pozadí | `#edf1ec` + jemný vzor | celý web a appka |
 
-**Písma:** Playfair Display (nadpisy) a Plus Jakarta Sans (text). **Maskot Tečka:** tenká linka jako logo, mění se v jídlo (talíř, pohár, dort…). **Vlastní ikonky** (29) místo emoji, se stejným lístkem jako Tečka.
+**Novinový a komiksový styl (fáze C):** hlavička jako titulní strana novin („Zpravodaj zdravé kuchyně bez výčitek“), tmavé obrysy a posunuté stíny, komiksová okénka s bublinou a rastrem v barvách hořčice `#e9b949`, růžové `#f3d0c8` a mátové `#d3e3c9`. Text je tmavší (`#1f1d1a`), aby měl na papírovém pozadí kontrast aspoň 4,5 : 1.
+
+**Písma:** Playfair Display (nadpisy) a Plus Jakarta Sans (text). **Maskot Tečka:** tenká linka jako logo, mění se v jídlo (talíř, pohár, dort…). **Vlastní ikonky** (přes 50 na webu a v appce, včetně 19 kreslených surovin do Hrnce) místo emoji, se stejným lístkem jako Tečka.
 
 ![Maskot Tečka ve 14 podobách](docs/case-study/tecka-podoby.webp)
 
@@ -182,7 +198,7 @@ flowchart LR
 
 - **Přístupnost (WCAG AA):** kontrast textu, ovládání klávesnicí, viditelný fokus, popisky pro čtečky, alergeny barvou i ikonou, animace vypnutelné. Prohlášení o přístupnosti na webu.
 - **SEO:** mapa webu, propojení cs/en (hreflang), náhledy při sdílení, data receptů pro Google (schema.org/Recipe).
-- **Soukromí:** stránka Ochrana soukromí, appka ukládá jen do prohlížeče, newsletter jen se souhlasem. Fotky receptů s volnou licencí a uvedeným autorem.
+- **Soukromí:** stránka Ochrana soukromí, appka bez účtu ukládá jen do prohlížeče, účet je nepovinný (Supabase v EU, data chrání Row Level Security), tipy e-mailem a newsletter jen se souhlasem, evidence GDPR. Fotky receptů s volnou licencí a uvedeným autorem.
 - **Bezpečnost:** žádná hesla v repozitářích (`.gitignore`, `.env`), rizika v `security_warnings.md`, aktualizace kritické zranitelnosti Next.js.
 
 ## 12. Výsledky v číslech
