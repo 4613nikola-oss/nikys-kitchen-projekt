@@ -21,6 +21,7 @@
 
 * **Nový web (od 2026-10-05):** `niky-web/` – **Next.js 16** (App Router, JavaScript, bez Tailwindu), statický export (`output: "export"`) pro GitHub Pages. Jazyky přes `app/[lang]/` (cs, en), texty v `dictionaries/*.json`. Před psaním kódu čti dokumentaci v `node_modules/next/dist/docs/` (verze se liší od tréninkových dat, viz `niky-web/AGENTS.md`). Spouštění: `docker compose up -d` → http://localhost:3000/cs/
 * **Next.js v Dockeru na Windows:** nové soubory dev server občas nezaregistruje → `docker compose restart web`. Obrázky z `public/` v `next/image` přes `asset()` z `lib/asset.js` (kvůli podsložce na hostingu)
+* **Hra (od 2026-12-27):** `nikys-kitchen-hra/` – Phaser 4 + TypeScript + Vite, v Dockeru (`docker compose up -d` → http://localhost:5173). Návody k Phaseru 4 jsou v `node_modules/phaser/skills/` (v4 se liší od v3 hlavně ve vykreslování). Texty v `src/texty/*.json`, barvy v `src/styl.ts`. Písma na plátně načítat s ukázkou českých znaků (latin-ext), jinak chybí háčky
 * **Starý web a appka:** `nikys-kitchen/` a `jidlo-od-a-z/` – čisté HTML, CSS, JS (běží dál, dokud nebude nový web hotový)
 * **Databáze (od 2026-11-07):** PostgreSQL 17 v `niky-web/docker-compose.yml` (+ Adminer na :8081, heslo v `.env`, vzor `.env.example`). Struktura `db/init/01-tabulky.sql`, obsah `db/init/02-data.sql` (nahraje se jen do prázdné databáze), záloha `docker compose exec db sh /db/zaloha.sh`. Web čte přes `lib/db.js` (balík `postgres` v4 – numeric vrací jako text) a `lib/content.js`. Při buildu na GitHubu běží dočasná databáze (služba v `nasazeni.yml`). Appka stahuje `api/appka.json` (pohled `appka_recepty`), záloha `js/data.js`
 * **Zatím ne:** přihlášení (Auth.js), živá databáze na internetu (newsletter a obchod potřebují server – např. Supabase)
@@ -98,6 +99,10 @@ D:\curzor_projekt\
 │   ├── docs/ukazky/          #   screenshoty do README (WebP)
 │   ├── assets/maskot/        #   Tečka – nálady a proměny (SVG)
 │   └── docker-compose.yml    #   vývoj jen v Dockeru
+├── nikys-kitchen-hra\        # 🎮 hra Tečka vaří (git: zatím jen lokálně, větve main/dev)
+│   ├── src/main.ts, styl.ts  #   nastavení hry, barvy a písma
+│   ├── src/sceny/, src/ui/   #   obrazovky a prvky – jeden soubor = jedna věc
+│   └── src/texty/            #   cs.json, en.json
 ├── jidlo-od-a-z\             # 📱 appka Jídlo od A–Z (git: 4613nikola-oss/jidlo-od-a-z, VEŘEJNÝ)
 │   ├── index.html            #   jediná stránka appky (záložky Profil/Můj den/Lednička/Recepty/Nákup)
 │   ├── css/app.css
