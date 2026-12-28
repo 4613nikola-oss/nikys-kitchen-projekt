@@ -27,7 +27,7 @@
 * **Zatím ne:** přihlášení přes Better Auth (až se serverem hry; appka zatím Supabase), živá databáze na internetu (newsletter a obchod potřebují server – např. Supabase)
 * **UI:** vlastní CSS, fonty Playfair Display (nadpisy) + Plus Jakarta Sans (text) z Google Fonts (v Next.js přes `next/font`)
 * **Data:** recepty a články jen v databázi (web i appka). Uživatelská data appky v `localStorage`.
-* **Hosting:** GitHub Pages – appka i nový web (`https://4613nikola-oss.github.io/nikys-kitchen-web/`, nasazuje `.github/workflows/nasazeni.yml` po pushi na `main`, basePath `/nikys-kitchen-web`). Všech 5 repozitářů je veřejných (rozhodnutí Niky 2026-11-07, hra 2026-12-27)
+* **Hosting:** GitHub Pages – appka i nový web (`https://4613nikola-oss.github.io/nikys-kitchen-web/`, nasazuje `.github/workflows/nasazeni.yml` po pushi na `main`, basePath `/nikys-kitchen-web`); hra na `https://4613nikola-oss.github.io/nikys-kitchen-hra/` (vlastní `nasazeni.yml`, rozvržení na návrh 720 × 960 v `src/obrazovka.ts`). Všech 5 repozitářů je veřejných (rozhodnutí Niky 2026-11-07, hra 2026-12-27)
 * **Commity** se podepisují soukromým e-mailem GitHubu (`…@users.noreply.github.com`, nastaveno globálně)
 * **Kontejnerizace:** Docker + nginx (appka), obraz `nikolapaluskova/jidlo-od-a-z` na Docker Hubu
 

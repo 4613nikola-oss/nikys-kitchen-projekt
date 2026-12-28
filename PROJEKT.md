@@ -1,7 +1,7 @@
 # Niky's Kitchen – kniha projektu
 
 Sem se zapisuje jen to, na čem jsme se v chatu **shodly**. Nápady, o kterých ještě nevíme, patří do části 💡 Nápady.
-Poslední aktualizace: 2026-12-27
+Poslední aktualizace: 2026-12-28
 
 ---
 
@@ -151,7 +151,7 @@ Seřazené podle doporučeného pořadí.
   * [x] Krok 1 postaven (na větvi, čeká na SQL v Supabase): **přehled uživatelů** (registrace, poslední přihlášení, cíl, jídelníček, uvařená jídla, hrnce, sbírka, oblíbené, souhlas), **statistiky** (noví, aktivní, cíle, průměrné hodnocení), **nejoblíbenější a nejvařenější recepty**, **segmenty** (Fit/Normal/Svaly, vege, bez lepku/mléka, noví, nevaří 14+ dní), **zpětná vazba** v appce (srdíčka + komentář), **evidence GDPR**, **souhlas s tipy e-mailem** v účtu (zvlášť od registrace)
   * [ ] Niky: spustit `supabase/crm.sql` v Supabase → Claude pustí ven
   * [ ] Krok 2: **uvítací e-maily** (den 0, 3, 7) a **připomínka „dlouho jsi nevařil/a“** přes Brevo – jen se souhlasem
-* [ ] **Hra Tečka vaří** (zatím jen u Niky v počítači, ne online):
+* [ ] **Hra Tečka vaří** – online: https://4613nikola-oss.github.io/nikys-kitchen-hra/
   * [x] Krok 1 – úvod: noviny, Tečka v okénku (dá se na ni ťukat, hlášky, točení), padající suroviny, menu miniher (2026-12-27)
   * [x] Krok 2 – hratelný **Hrnec**: recept, přetáhnout i ťuknout, 0–3 hvězdy (2026-12-27)
   * [x] **Hrnec se šuplíky** (rozhodnutí Niky 2026-12-28 – pás k vaření nesedí; hotovo a Niky se líbí): suroviny vykukují ze šuplíků a skříněk kuchyňské linky, ťukneš na ty z receptu, než se schovají; ke konci rychleji. Srdíčka, kombo, překypění, efekty, návod a tipy zůstávají
@@ -159,7 +159,8 @@ Seřazené podle doporučeného pořadí.
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
   * [x] Na mobilu a tabletu svižnější šuplíky (o 20 %, prstem se ťuká rychleji než myší) (2026-12-28)
   * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin
-  * [ ] **Hra online na GitHub Pages** hned po Hrnci (rozhodnutí Niky 2026-12-28) – ven až na pokyn „pusť to ven“, rozpracované hry v menu jako BRZY
+  * [x] **Hra online na GitHub Pages** (2026-12-28): po nahrání do `main` se sama zkontroluje, otestuje a zveřejní; rozpracované hry jsou v menu jako BRZY
+  * [x] Hra vyplní celé okno na mobilu, tabletu i širokém monitoru, nic se neořízne (připomínka Niky 2026-12-28)
   * [ ] **Server** (žebříček, ukládání postupu, přihlášení přes Better Auth) až budou hry hotové (rozhodnutí Niky 2026-12-28)
 * [ ] **Pozvánky do účtu** (rozhodnutí Niky 2026-12-28): Niky přidá člověka (tester, zákazník kurzu nebo kuchařky), tomu přijde e-mail s odkazem, který ho rovnou přihlásí – **bez hesla**, příště se přihlašuje kódem jako ostatní. Potřebuje kousek serveru (tajný klíč správce nesmí být v prohlížeči) → postavit spolu se serverem hry. Pozn.: přihlášení kódem se zadává jen jednou na zařízení, pak zůstaneš přihlášená
 * [ ] **Rohlík/Košík:** vyhledávání nenachází produkty – Niky pošle adresu z vyhledání na rohlik.cz a kosik.cz, Claude opraví
