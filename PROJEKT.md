@@ -157,7 +157,11 @@ Seřazené podle doporučeného pořadí.
   * [x] **Hrnec se šuplíky** (rozhodnutí Niky 2026-12-28 – pás k vaření nesedí; hotovo a Niky se líbí): suroviny vykukují ze šuplíků a skříněk kuchyňské linky, ťukneš na ty z receptu, než se schovají; ke konci rychleji. Srdíčka, kombo, překypění, efekty, návod a tipy zůstávají
   * [ ] **Nová minihra Žonglování** (rozhodnutí Niky 2026-12-28): Tečka vyhazuje suroviny do vzduchu, chytáš je ťuknutím, než spadnou – samostatně v menu
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
-  * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin, hra online
+  * [x] Na mobilu a tabletu svižnější šuplíky (o 20 %, prstem se ťuká rychleji než myší) (2026-12-28)
+  * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin
+  * [ ] **Hra online na GitHub Pages** hned po Hrnci (rozhodnutí Niky 2026-12-28) – ven až na pokyn „pusť to ven“, rozpracované hry v menu jako BRZY
+  * [ ] **Server** (žebříček, ukládání postupu, přihlášení přes Better Auth) až budou hry hotové (rozhodnutí Niky 2026-12-28)
+* [ ] **Pozvánky do účtu** (rozhodnutí Niky 2026-12-28): Niky přidá člověka (tester, zákazník kurzu nebo kuchařky), tomu přijde e-mail s odkazem, který ho rovnou přihlásí – **bez hesla**, příště se přihlašuje kódem jako ostatní. Potřebuje kousek serveru (tajný klíč správce nesmí být v prohlížeči) → postavit spolu se serverem hry. Pozn.: přihlášení kódem se zadává jen jednou na zařízení, pak zůstaneš přihlášená
 * [ ] **Rohlík/Košík:** vyhledávání nenachází produkty – Niky pošle adresu z vyhledání na rohlik.cz a kosik.cz, Claude opraví
 * [x] **Hrnec místo razítek** (2026-12-02, online): za uvařené jídlo ilustrace suroviny do hrnce, 5 surovin = plný hrnec = odemčený recept do sbírky (zatím recept, který jsi ještě nevařila; až budou recepty od babičky, odemknou se přednostně ty), Tečka se mění podle plných hrnců (1 vaří, 3 slaví, 6 dort). Brzdy: jen dnešní jídla z plánu, každé jen jednou. Razítka za den, týden a malou změnu zrušena, malá změna zůstává jako tip
 * [ ] **Fotky ke krokům receptů:** vlastní fotky od Niky (nejlepší), nebo AI ilustrace s poznámkou
