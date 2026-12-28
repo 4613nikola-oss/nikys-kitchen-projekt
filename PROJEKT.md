@@ -1,7 +1,7 @@
 # Niky's Kitchen – kniha projektu
 
 Sem se zapisuje jen to, na čem jsme se v chatu **shodly**. Nápady, o kterých ještě nevíme, patří do části 💡 Nápady.
-Poslední aktualizace: 2026-12-28
+Poslední aktualizace: 2026-12-29
 
 ---
 
@@ -156,7 +156,14 @@ Seřazené podle doporučeného pořadí.
   * [x] Krok 2 – hratelný **Hrnec**: recept, přetáhnout i ťuknout, 0–3 hvězdy (2026-12-27)
   * [x] **Hrnec se šuplíky** (rozhodnutí Niky 2026-12-28 – pás k vaření nesedí; hotovo a Niky se líbí): suroviny vykukují ze šuplíků a skříněk kuchyňské linky, ťukneš na ty z receptu, než se schovají; ke konci rychleji. Srdíčka, kombo, překypění, efekty, návod a tipy zůstávají
   * [x] **Komiksové názvy miniher** (rozhodnutí Niky 2026-12-28): Hrnec = **Žbluňk!**, Žonglování = **Chňap!**, Žravá kulička = **Mňam!**, Trh = **Cink!** (anglicky Plop!, Snap!, Yum!, Ka-ching!)
-  * [ ] **Nová minihra Chňap!** (dřív Žonglování, rozhodnutí Niky 2026-12-28): Tečka vyhazuje suroviny do vzduchu, chytáš ovoce na ovocný salát, než spadne; zkažené a zeleninu necháš spadnout. Dvě suroviny naráz letí od sebe. **Na mobilu ťukáš, na počítači chytáš do misky** (myš nebo šipky – rozhodnutí Niky 2026-12-28, myší se na letící věci kliká špatně). Postaveno, čeká na vyzkoušení od Niky
+  * [ ] **Nová minihra Chňap!** (dřív Žonglování, rozhodnutí Niky 2026-12-28): Tečka vyhazuje suroviny do vzduchu, chytáš ty z receptu, než spadnou; zkažené a nepatřící necháš spadnout. Dvě suroviny naráz letí od sebe. **Na mobilu ťukáš, na počítači chytáš do misky** (myš nebo šipky – rozhodnutí Niky 2026-12-28, myší se na letící věci kliká špatně). Postaveno, čeká na vyzkoušení od Niky
+  * [ ] **Delší hry se třemi chody** (rozhodnutí Niky 2026-12-29 – hry zhruba dvakrát delší a v některé fázi se mají změnit). Mezi chody přestávka „2. CHOD“, za hotový chod hvězda a srdíčko zpátky. Postaveno, čeká na vyzkoušení od Niky:
+    * **Chňap!** (asi 3 min): ovocný salát → **zeleninový salát, kde se pravidla otočí** (chytá se zelenina, ovoce je chyták) → smoothie na rychlost se **zlatými surovinami** za bonus
+    * **Žbluňk!** (asi 2,5 min): zeleninová polévka → **omeleta s tajným receptem** (ukáže se jen na 4 s, pak si ho musíš pamatovat) → zeleninová pizza na rychlost se zlatými surovinami
+  * [ ] Pak obě hry **pustit ven** (až Niky řekne) – Niky pošle odkaz mailem
+  * [ ] **Mňam!** = Tečka-housenka (rozhodnutí 2026-12-28): kutálíš Tečku po ubrusu, sbíráš ovoce do smoothie, za ní se táhne vláček surovin, nesmíš se kousnout do ocasu. Pravidla a testy hotové, obrazovka chybí. **Bludiště s mouchami** bude samostatná hra později (pracovně **Bzzz!**)
+  * [ ] **Aha!** = pexeso (rozhodnutí Niky 2026-12-29): páruje se obrázek suroviny s krátkou pravdivou informací (citron ↔ hodně vitaminu C, sýr ↔ vápník…); po nalezení páru bublina „Věděl/a jsi?“. Fakta jednoduchá, bez zdravotních slibů, ověřená podle zdrojů
+  * Pořadí: chody → pustit ven → Mňam! → Aha! → další hry z nápadů
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
   * [x] Na mobilu a tabletu svižnější šuplíky (o 20 %, prstem se ťuká rychleji než myší) (2026-12-28)
   * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin
@@ -265,6 +272,7 @@ Seřazené podle doporučeného pořadí.
   3. ~~**Pitný režim, bílkoviny, vegetariáni**~~ → rozhodnuto a hotovo, viz Úkoly
   4. **Registrace (Fáze D)** → ✅ rozhodnuto, ⏳ **rozpracováno** (čeká na SQL a nastavení v Supabase), viz Úkoly
   5. **Komunita (Fáze E)** → ✅ rozhodnuto, ⏳ čeká na účty (kostra Od babičky hotová), viz Úkoly
+* **Další minihry Tečky** (návrhy 2026-12-29, Claude doporučuje Křup! a Šup!): **Křup!** – skládáš talíř podle objednávky Tečky (čtvrtky zelenina / bílkovina / příloha); **Šup!** – skládáš nákup do ledničky (co kam patří), jako skládačka; **Bublá!** – hlídáš čtyři hrnce na plotně (zamíchat, ubrat oheň, přisolit); **Hm?** – hádáš jídlo podle odkrývaných surovin, odkaz na recept; **Cvak!** – fotíš na trhu jen sezónní ovoce a zeleninu; **Hop!** – Tečka skáče po pultu a uhýbá kapkám oleje; **Pssst!** – kořeníš jídlo na otáčejícím se talíři ve správnou chvíli
 * **Štítná žláza:** lidé po jejím odstranění často řeší přibírání (v průměru asi +2 kg) – téma pro článek a pro upozornění v kalkulačce
 
 ---
