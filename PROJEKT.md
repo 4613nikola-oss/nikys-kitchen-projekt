@@ -154,7 +154,7 @@ Seřazené podle doporučeného pořadí.
 * [ ] **Hra Tečka vaří** (zatím jen u Niky v počítači, ne online):
   * [x] Krok 1 – úvod: noviny, Tečka v okénku (dá se na ni ťukat, hlášky, točení), padající suroviny, menu miniher (2026-12-27)
   * [x] Krok 2 – hratelný **Hrnec**: recept, přetáhnout i ťuknout, 0–3 hvězdy (2026-12-27)
-  * [ ] **Hrnec se šuplíky** (rozhodnutí Niky 2026-12-28 – pás k vaření nesedí): suroviny vykukují ze šuplíků a skříněk kuchyňské linky, ťukneš na ty z receptu, než se schovají; ke konci rychleji. Srdíčka, kombo, překypění, efekty, návod a tipy zůstávají
+  * [x] **Hrnec se šuplíky** (rozhodnutí Niky 2026-12-28 – pás k vaření nesedí; hotovo a Niky se líbí): suroviny vykukují ze šuplíků a skříněk kuchyňské linky, ťukneš na ty z receptu, než se schovají; ke konci rychleji. Srdíčka, kombo, překypění, efekty, návod a tipy zůstávají
   * [ ] **Nová minihra Žonglování** (rozhodnutí Niky 2026-12-28): Tečka vyhazuje suroviny do vzduchu, chytáš je ťuknutím, než spadnou – samostatně v menu
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
   * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin, hra online
