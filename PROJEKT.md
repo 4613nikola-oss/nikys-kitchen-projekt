@@ -161,9 +161,9 @@ Seřazené podle doporučeného pořadí.
     * **Chňap!** (asi 3 min): ovocný salát → **zeleninový salát, kde se pravidla otočí** (chytá se zelenina, ovoce je chyták) → smoothie na rychlost se **zlatými surovinami** za bonus
     * **Žbluňk!** (asi 2,5 min): zeleninová polévka → **omeleta s tajným receptem** (ukáže se jen na 4 s, pak si ho musíš pamatovat) → zeleninová pizza na rychlost se zlatými surovinami
   * [ ] Pak obě hry **pustit ven** (až Niky řekne) – Niky pošle odkaz mailem
-  * [ ] **Mňam!** = Tečka-housenka (rozhodnutí 2026-12-28): kutálíš Tečku po ubrusu, sbíráš ovoce do smoothie, za ní se táhne vláček surovin, nesmíš se kousnout do ocasu. Pravidla a testy hotové, obrazovka chybí. **Bludiště s mouchami** bude samostatná hra později (pracovně **Bzzz!**)
+  * [ ] **Mňam!** = Tečka-housenka (rozhodnutí 2026-12-28): kutálíš Tečku po ubrusu, sbíráš ovoce do smoothie, za ní se táhne vláček surovin, nesmíš se kousnout do ocasu. Na mobilu se řídí **tahem prstu** (nemusíš ho zvedat), na počítači šipkami nebo WASD. **Postaveno, čeká na vyzkoušení od Niky** – tři chody (asi 2,5 min): ovocné smoothie → **salát se slánkami** (do slánky nesmíš narazit, HEPČÍ!) → zelené smoothie na rychlost se zlatými surovinami. **Bludiště s mouchami** bude samostatná hra později (pracovně **Bzzz!**)
   * [ ] **Aha!** = pexeso (rozhodnutí Niky 2026-12-29): páruje se obrázek suroviny s krátkou pravdivou informací (citron ↔ hodně vitaminu C, sýr ↔ vápník…); po nalezení páru bublina „Věděl/a jsi?“. Fakta jednoduchá, bez zdravotních slibů, ověřená podle zdrojů
-  * Pořadí: chody → pustit ven → Mňam! → Aha! → další hry z nápadů
+  * Pořadí (upraveno 2026-12-29 – Niky chce nejdřív další hry): chody → Mňam! → Aha! → pustit ven → další hry z nápadů
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
   * [x] Na mobilu a tabletu svižnější šuplíky (o 20 %, prstem se ťuká rychleji než myší) (2026-12-28)
   * [ ] Další pasti (slánka), zvuky (+ citoslovce místo zvuku už jsou), tajný recept jako titulní strana novin
