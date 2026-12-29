@@ -1,7 +1,7 @@
 # Niky's Kitchen – kniha projektu
 
 Sem se zapisuje jen to, na čem jsme se v chatu **shodly**. Nápady, o kterých ještě nevíme, patří do části 💡 Nápady.
-Poslední aktualizace: 2026-12-29
+Poslední aktualizace: 2026-12-30
 
 ---
 
@@ -165,11 +165,12 @@ Seřazené podle doporučeného pořadí.
   * [ ] **Aha!** = pexeso (rozhodnutí Niky 2026-12-29): páruje se obrázek suroviny s krátkou pravdivou informací (citron ↔ hodně vitaminu C, sýr ↔ vápník…); po nalezení páru okno „AHA!“ s celou informací. Fakta jednoduchá, bez zdravotních slibů. **Postaveno, čeká na vyzkoušení od Niky** – bez srdíček (kdo fakt nezná, nemá být trestaný), hraje se na čas; tři chody (asi 3 min): ovoce (na začátku se dá nakouknout) → do salátu (víc karet) → velký mix (Tečka občas prohodí dvě zakryté karty). Jde hrát i šipkami a Enterem
   * [x] **Menu her ve dvou řadách po třech** s většími dlaždicemi (přání Niky 2026-12-29); zamčená hra je růžová s červeným BRZY, hra pod myší zezelená. Hlavička je výš, přepínač jazyka je vedle titulku
   * [ ] **Šestá hra Křup!** (2026-12-29, Niky chtěla šest her; zatím v menu jako BRZY): skládáš talíř podle objednávky Tečky (čtvrtky zelenina / bílkovina / příloha)
-  * [ ] **Cink!** (rozhodnutí Niky 2026-12-29): trh s peněženkou + sezónní trh + **pěstování a směna** – na záhonku něco vypěstuješ a na trhu to vyměníš nebo prodáš a koupíš, co je na seznamu. Přesná pravidla navrhne Claude
-  * [ ] **Ikonky her = Tečka-hrdinka a parťáci** (rozhodnutí Niky 2026-12-29): každou hru vede jeden pomocník v komiksovém stylu Tečky. Niky navrhla parťáky **Vykřičník** a **Čárku** (Tečka, Vykřičník, Čárka = rodina interpunkce)
-  * [x] **Tečka se na kartách her proměňuje** ve věc z té hry a zase zpátky (2026-12-29): Žbluňk! hrnec, Chňap! miska, Mňam! housenka, Aha! žárovka, Cink! mince, Křup! talíř, Fakt?! lupa, Šust! květináč, Haló! zvonek. V menu je teď devět her (3 × 3), hrát se dají první čtyři. Kdo má v telefonu nebo počítači vypnuté animace, vidí jen proměnu bez pohybu. Čeká na názor Niky
+  * [ ] **Cink!** (rozhodnutí Niky 2026-12-29): trh s peněženkou + sezónní trh + **pěstování a směna** – na záhonku něco vypěstuješ a na trhu to vyměníš nebo prodáš a koupíš, co je na seznamu. **Postaveno, čeká na vyzkoušení od Niky** (2026-12-30) – na třech stáncích se střídá zboží s cenou, kupuješ jen to, co je na seznamu, a hlídáš, aby ti vystačily peníze. Bez srdíček, hraje se na čas; tři chody (asi 3 min): nákup → letní trh (zboží **z farmy** je levnější a za bonus, **dovoz** dražší) → směna (místo mincí platíš mrkví a rajčaty ze záhonku). Na počítači jde hrát i klávesami 1, 2, 3 nebo šipkami
+  * [x] **Tečka se na kartách her proměňuje** ve věc z té hry a zase zpátky (2026-12-29): Žbluňk! hrnec, Chňap! miska, Mňam! housenka, Aha! žárovka, Cink! mince, Křup! talíř, Fakt?! lupa, Šust! květináč, Haló! zvonek (místo dřívějšího nápadu s parťáky Vykřičníkem a Čárkou). Nakonec jen proměny, bez obyčejné Tečky – kresby zjednodušené, ale tak, aby šlo poznat, co to je. V menu je devět her (3 × 3), hrát se dá prvních pět. Kdo má v telefonu nebo počítači vypnuté animace, vidí jen proměnu bez pohybu. Čeká na názor Niky
   * [x] Mrkev překreslená, ať nevypadá jako kladívko nebo hůl (připomínka Niky 2026-12-29)
   * [ ] **Administrace her** (úpravy textů, receptů chodů, faktů do Aha!, obtížnosti) – až se serverem a přihlášením (rozhodnutí Niky 2026-12-29)
+  * [ ] **Fakt?!** (pravda/nepravda), **Šust!** (farmaření) a **Haló!** (objednávky od lidí) – nápady Niky 2026-12-29, v menu zatím jako BRZY
+  * [ ] **Tečka v okénku menu tematicky oblečená** a po ťuknutí dělá věci k tématu (přání Niky 2026-12-29, zatím odloženo – nejdřív hry)
   * Pořadí (upraveno 2026-12-29 – Niky chce nejdřív další hry): chody → Mňam! → Aha! → Cink! → pustit ven → další hry z nápadů
   * [x] Hrnec těžší (přání Niky, 2026-12-28): ~~pás~~ (nahrazen šuplíky), který ke konci hodně zrychlí, **3 srdíčka**, kombo, suroviny se kazí až na pásu (sekundu předem se třesou, v ruce se nekazí), **hrnec překypí** → ťuknout na Tečku (poklička), komiksové efekty (ŠPLÍCH!, kapky, záblesk), **návod jen napoprvé** (pak přes „?“), na konci **co se pokazilo a tip**
   * [x] Na mobilu a tabletu svižnější šuplíky (o 20 %, prstem se ťuká rychleji než myší) (2026-12-28)
