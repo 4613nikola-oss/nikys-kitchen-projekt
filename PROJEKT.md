@@ -1,7 +1,7 @@
 # Niky's Kitchen – kniha projektu
 
 Sem se zapisuje jen to, na čem jsme se v chatu **shodly**. Nápady, o kterých ještě nevíme, patří do části 💡 Nápady.
-Poslední aktualizace: 2026-12-31
+Poslední aktualizace: 2027-01-02
 
 ---
 
@@ -109,6 +109,7 @@ ikys-krabicky.myshopify.com`, zdarma bez limitu. Ukázková data od Shopify smaz
 * **2026-11-16** – **Obchod:** maskot obchodu je Tečka-košík. U produktů je ukázka jako rozevřená kniha (dvojstrana se skutečným receptem nebo dnem z plánu), formulář „Mám zájem“ až dole, nahoře jen tlačítko. „O mně“ má polaroid pro fotku (karikaturu Niky dodělat podle její fotky), pravidla vaření a co tu dělám
 * **2026-11-17** – **Nový styl „noviny + komiks“** (web i appka): hlavička jako titulní strana novin (ročník, datum vydání, cena: zdarma), velké titulky, rubriky s linkami, novinový papír s jemným rastrem, komiksové panely s bublinami a vtipnými hláškami („Komiks dne“), tlačítka a karty s tmavou linkou a posunutým stínem. Maskot: **Tečka v komiksovém stylu** (silná linka, ručičky, velké oči, rastr) + nový parťák **Vařečka**. Tenká Tečka zálohovaná v `assets/maskot/linka/`. Návrh v `podklady/navrhy/komiks-noviny.html`
 * **2026-12-27** – **Hra „Tečka vaří“** jako samostatný projekt (na stejné adrese github.io jako web a appka, takže sdílí nákupní seznam). Herní engine Phaser 4 (open source, zdarma), TypeScript a Vite, vše v Dockeru. **Barvy a styl webu** (noviny + komiks), ne bordó/fialová. Kód píše Claude, vede Niky krok za krokem a rozhodujeme spolu. První minihra **Hrnec**, pak Žravá kulička a Trh. Kód psát přehledně a udržitelně (texty a barvy na jednom místě, jeden soubor = jedna věc). Hra bude mít **veřejný repozitář na GitHubu** (souhlas Niky)
+* **2027-01-02** – **Administrace obsahu (Payload)** jako druhá varianta vedle databáze v Admineru: recepty, články a fotky se přidávají, upravují a mažou ve formulářích bez kódu, česky i anglicky. Koncepty (rozepsané není vidět) a historie verzí (chybu jde vrátit). Účty týmu s rolemi **admin** a **redaktor**, hesla zašifrovaná, po 5 špatných pokusech se účet zamkne. Do portfolia **oba způsoby**: lokálně v Dockeru (vývoj, data u Niky) a v cloudu (Vercel + Neon, dostupné odkudkoli). Přihlášení má Payload vlastní, Better Auth kvůli tomu není potřeba. Čistý nový projekt, starý payload-app na ploše je jiný projekt a zůstává (rozhodnutí Niky 2027-01-02)
 * **2026-12-27** – **Přihlášení:** v appce zůstává Supabase. Auth.js ne (od září 2025 jen v údržbě). Až bude mít hra vlastní server (Node.js + SQLite), postavíme přihlášení přes **Better Auth** (nástupce Auth.js) a naučíme se, jak funguje
 * **2026-12-26** – **Hlavička webu souměrně:** název a podtitul přesně uprostřed stránky, logo NK vlevo i vpravo. Na mobilu jedno logo nad názvem. Menu v zelené liště zůstává zarovnané vlevo
 * **2026-10-03** – Design musí být **responzivní** (mobil, tablet, počítač)
